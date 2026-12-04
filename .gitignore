@@ -8,4 +8,8 @@ lab*.ipynb
 # MyST build outputs
 _build
 DOHMH_New_York_City_Restaurant_Inspection_Results_20261112.csv
-WDICSV.csv
+# Ignore all CSV files
+*.csv
+*.CSV
+*.xlsx
+*.xls
