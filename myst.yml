@@ -14,7 +14,7 @@ project:
     - file: Lecture 16 Example.ipynb
     - file: Project_1.ipynb
       title: Project 1
-    - file: project2.ipynb
+    - file: Project_2.ipynb
       title: Project 2
 
 site:
